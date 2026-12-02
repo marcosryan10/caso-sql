@@ -1,0 +1,8 @@
+{
+  "name": "caso-sql",
+  "version": "1.1.0",
+  "private": true,
+  "description": "Jogo de investigação com desafios SQL",
+  "scripts": { "postinstall": "node scripts/copy-sqlite.cjs", "test": "node test.cjs" },
+  "dependencies": { "sql.js": "1.13.0" }
+}

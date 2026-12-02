@@ -1,0 +1,4 @@
+node_modules/
+*.log
+dist/vendor/sql-wasm.js
+dist/vendor/sql-wasm.wasm
