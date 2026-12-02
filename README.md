@@ -2,7 +2,7 @@
 
 Um jogo de investigação para praticar SQL. Descubra o paradeiro de um estudante consultando os registros do campus e reúna as evidências de um desvio de equipamentos.
 
-[Jogar online](https://caso-sql-campus-0212.magicrowan8.chatgpt.site/)
+[Jogar online](https://marcosryan10.github.io/caso-sql/)
 
 ## Como jogar
 
@@ -59,3 +59,7 @@ Execute `npm test`. A suíte verifica as 12 opções de personagem nos 12 desafi
 ## Dependências
 
 sql.js usa licença MIT, preservada em dist/vendor/LICENSE-sql.js.txt. As fontes externas são opcionais e possuem alternativas do sistema.
+
+## Publicação no GitHub Pages
+
+O workflow `.github/workflows/pages.yml` instala o SQLite, executa os testes e publica o conteúdo de `dist`. Atualizações na branch `main` são publicadas automaticamente após os testes passarem. O Pages está configurado para usar GitHub Actions.
